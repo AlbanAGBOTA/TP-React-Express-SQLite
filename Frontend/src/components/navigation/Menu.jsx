@@ -27,18 +27,15 @@ function Menu() {
             {/* Liens de gauche */}
             <div className={styles.navLinks}>
                 <NavLink to="/" end className={classeLien}>
-                    {" "}
-                    Accueil{" "}
+                    Accueil
                 </NavLink>
                 {estAdmin ? (
                     <NavLink to="/admin/produits" className={classeLien}>
-                        {" "}
                         Administration
                     </NavLink>
                 ) : (
                     <NavLink to="/catalogue" className={classeLien}>
-                        {" "}
-                        Catalogue{" "}
+                        Catalogue
                     </NavLink>
                 )}
 
@@ -64,7 +61,7 @@ function Menu() {
                 ) : (
                     <>
                         <span className={styles.welcomeText}>
-                            Bonjour,{" "}
+                            Bonjour,
                             <span className={styles.userName}>
                                 {utilisateur?.prenom || "Utilisateur"}
                             </span>

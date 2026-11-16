@@ -78,17 +78,21 @@ function Catalogue() {
                                 onChange={(e) => setRecherche(e.target.value)}
                             />
                             {recherche && (
-                                <Bouton  type="button"
+                                <Bouton
+                                    type="button"
                                     className={styles.effacerRecherche}
                                     onClick={() => setRecherche("")}
-                                    aria-label="Effacer la recherche">
-                                         ×
+                                    aria-label="Effacer la recherche"
+                                >
+                                    ×
                                 </Bouton>
                             )}
                         </div>
                     </div>
                     <div className={styles.actionsEntete}>
-                        <Link to="/produits" className={styles.lienBouton}>
+                        <Link
+                            to="/admin/produits/nouveau"
+                            className={styles.lienBouton}>
                             + Enregistrer un produit
                         </Link>
                     </div>

@@ -1,0 +1,73 @@
+.page {
+    width: 100%;
+}
+
+.entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.entete h1 {
+    margin: 0 0 8px;
+    color: #172b4d;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.entete p {
+    margin: 0;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Grille des statistiques */
+.statistiques {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Carte statistique */
+.carte {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background-color: #dbeafe;
+    color: #2563eb;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.carte p {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.carte h2 {
+    margin: 0 0 5px;
+    color: #172b4d;
+    font-size: 1.6rem;
+}
+
+.carte span {
+    color: #94a3b8;
+    font-size: 0.75rem;
+}

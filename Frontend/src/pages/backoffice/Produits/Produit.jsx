@@ -57,21 +57,9 @@ function Produit() {
                 setLoading(false);
                 return;
             }
-
-            // setSucces(true);
-            // setFormData({
-            //     nom: "",
-            //     prix: "",
-            //     description: "",
-            //     categorie: "",
-            //     stock: "",
-            //     image: "",
-            // });
-
             // Le produit a bien été enregistré dans la base de données.
             // On retourne à la liste des produits.
-            navigate("/produit");
-
+            navigate("/admin/produits");
         } catch (err) {
             console.error(err);
             setErreur(
@@ -184,5 +172,4 @@ function Produit() {
         </div>
     );
 }
-
 export default Produit;
